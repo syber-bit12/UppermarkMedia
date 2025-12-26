@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Uppermark Media — Performance Digital</title>
+
+<style>
+:root {
+  --black-pure: #000000;
+  --black-soft: #0a0a0a;
+  --white: #ffffff;
+  --gray: #bdbdbd;
+}
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Inter, system-ui, sans-serif;
+  background: var(--black-soft);
+  color: var(--white);
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+/* CONTAINER */
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 80px 24px;
+}
+
+/* TEXTOS */
+h1, h2, h3 {
+  font-weight: 700;
+}
+
+h1 {
+  font-size: clamp(2.4rem, 5vw, 4rem);
+  line-height: 1.1;
+}
+
+h2 {
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  margin-bottom: 16px;
+}
+
+p {
+  color: var(--gray);
+  max-width: 760px;
+  margin-top: 8px;
+}
+
+/* BOTÃO */
+.btn {
+  display: inline-block;
+  margin-top: 32px;
+  padding: 16px 38px;
+  border: 1px solid var(--white);
+  text-decoration: none;
+  color: var(--white);
+  font-weight: 600;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background: var(--white);
+  color: var(--black-pure);
+}
+
+/* HERO */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.hero > div {
+  display: flex;
+  flex-direction: column;
+  gap: 12px; /* textos mais próximos */
+}
+
+/* SECTIONS */
+.section {
+  border-top: 1px solid #1a1a1a;
+  padding-top: 60px;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 28px;
+  margin-top: 40px;
+}
+
+.card {
+  background: #111;
+  padding: 32px;
+  border-radius: 18px;
+  border: 1px solid #1f1f1f;
+  transition: transform 0.3s ease, border 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  border-color: var(--white);
+}
+
+.card h3 {
+  margin-bottom: 10px;
+}
+
+/* CTA FINAL */
+.cta {
+  text-align: center;
+}
+
+.cta p {
+  margin: auto;
+}
+
+/* WHATSAPP FLOAT */
+.float-cta {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  padding: 14px 22px;
+  background: var(--white);
+  color: var(--black-pure);
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 40px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.4);
+  transition: transform .3s ease;
+  z-index: 10;
+}
+
+.float-cta:hover {
+  transform: scale(1.05);
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 40px 20px;
+  border-top: 1px solid #1a1a1a;
+  color: #666;
+  font-size: .9rem;
+}
+
+/* ANIMAÇÃO */
+.fade {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.8s ease;
+}
+
+.fade.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* RESPONSIVIDADE EXTRA */
+@media (min-width: 1200px) {
+  .hero h1 {
+    font-size: 4rem;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<a href="https://wa.me/5584991938546" class="float-cta" target="_blank">
+  WhatsApp
+</a>
+
+<!-- HERO -->
+<section class="hero container fade">
+  <div>
+    <h1>
+      MARKETING<br>
+      NÃO É SORTE.<br>
+      É MÉTODO.
+    </h1>
+
+    <span>Performance • Estratégia • Crescimento Real</span>
+
+    <a href="https://wa.me/5584991938546" class="btn" target="_blank">
+      Falar com a Uppermark
+    </a>
+  </div>
+</section>
+
+<!-- MANIFESTO -->
+<section class="section container fade">
+  <h2>Elevamos marcas ao próximo nível. Com estratégia e precisão.</h2>
+  <p>
+    Na Uppermark Media, Não acreditamos em fórmulas prontas. Unimos inteligência creativa com a uma análise de dados rigorosa para transformar cliques em clientes e investimentos em lucro real para o seu negócio.
+  </p>
+</section>
+
+<!-- SERVIÇOS -->
+<section class="section container fade">
+  <h2>O que entregamos</h2>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Tráfego Inteligente</h3>
+      <p>Anúncios focados em conversão real e crescimento sustentável.</p>
+    </div>
+
+    <div class="card">
+      <h3>Estratégia Digital</h3>
+      <p>Planejamento sólido com foco total em performance.</p>
+    </div>
+
+    <div class="card">
+      <h3>Conteúdo de Alta Performance</h3>
+      <p>Criativos que prendem atenção e fortalecem marca.</p>
+    </div>
+
+    <div class="card">
+      <h3>Monitoramento de Dados</h3>
+      <p>Leitura constante, otimização contínua e decisões inteligentes.</p>
+    </div>
+  </div>
+</section>
+
+<!-- MÉTODO -->
+<section class="section container fade">
+  <h2>Nosso método é simples</h2>
+  <p>
+    Estratégia primeiro. Execução consciente.
+    Testes constantes. Dados no comando.
+    O resto é ajuste fino.
+  </p>
+</section>
+
+<!-- CTA FINAL -->
+<section class="section container cta fade">
+  <h2>Marcas fortes não improvisam.</h2>
+  <p>
+    Se você quer crescer com método, clareza
+    e profissionalismo, a Uppermark é o próximo passo.
+  </p>
+
+  <a href="mailto:carlos287934@gmail.com" class="btn">
+    Falar por e-mail
+  </a>
+</section>
+
+<footer>
+  © Uppermark Media — O braço estratégico do seu crescimento.
+</footer>
+
+<script>
+const elements = document.querySelectorAll('.fade');
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('show');
+    }
+  });
+}, { threshold: 0.2 });
+
+elements.forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
